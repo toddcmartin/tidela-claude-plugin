@@ -19,5 +19,9 @@
     "contractors"
   ],
   "icon": ".claude-plugin/icon.png",
-  "privacyPolicyUrl": "https://tidela.ai/legal/privacy.html"
+  "privacyPolicyUrl": "https://tidela.ai/legal/privacy.html",
+  "repository": "https://github.com/toddcmartin/tidela-claude-plugin",
+  "termsOfServiceUrl": "https://tidela.ai/legal/terms.html",
+  "supportUrl": "https://tidela.ai/contact.html",
+  "documentationUrl": "https://tidela.ai/connect-ai.html"
 }
