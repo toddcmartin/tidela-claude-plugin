@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "tidela": {
+      "type": "http",
+      "url": "https://app.tidela.ai/mcp"
+    }
+  }
+}

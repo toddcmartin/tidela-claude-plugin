@@ -1,0 +1,10 @@
+{
+  "name": "tidela",
+  "displayName": "Tidela",
+  "version": "1.0.0",
+  "description": "Your company's customers, jobs, deals and people from Tidela, with ready-made skills: a daily briefing, call prep, pipeline review, follow-up drafts, and turning call notes into record updates you approve.",
+  "author": { "name": "Tidela", "email": "info@tidela.ai", "url": "https://tidela.ai" },
+  "homepage": "https://tidela.ai",
+  "license": "MIT",
+  "keywords": ["crm", "sales", "pipeline", "call prep", "construction", "contractors"]
+}
